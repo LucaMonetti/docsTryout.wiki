@@ -1,0 +1,1 @@
+In questa sezione verranno indicate tutte le informazioni necessarie al team di sviluppo per la pianificazione, l'organizzazione e lo sviluppo del progetto.
